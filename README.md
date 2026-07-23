@@ -11,8 +11,8 @@ A visually accurate recreation of the Amazon homepage with an organized layout, 
 
 To run this project locally:
 ```bash
-git clone https://github.com/mhdakiv/amazon-clone.git
-cd amazon-clone
+git clone https://github.com/mhdakiv/Amazon-Clone.git
+cd Amazon-Clone
 ```
 
 Open index.html in your browser to view it.
